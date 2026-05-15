@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Marimba Chapina</title>
+
+<style>
+
+/* ======================= */
+/* ===== ESTILO GENERAL == */
+/* ======================= */
+
+body{
+
+    margin:0;
+
+    font-family:Arial;
+
+    background:linear-gradient(to bottom, #8B5E3C, #C49A6C);
+
+    color:#EAF6FF;
+}
+
+/* ======================= */
+/* ======== BANNER ======= */
+/* ======================= */
+
+.banner{
+
+    width:100%;
+
+    /* MAS ALTO PARA VER TODO EL BANNER */
+
+    min-height:850px;
+
+    /* ============================================ */
+    /* ===== CAMBIA SOLO EL NOMBRE SI QUIERES ===== */
+    /* ============================================ */
+
+    background-image:url("Presentación Proyecto de Música Instrumentos Ilustrada Infantil Amarillo y Rojo.png");
+
+    background-repeat:no-repeat;
+
+    /* MUESTRA TODA LA IMAGEN */
+
+    background-size:contain;
+
+    background-position:center top;
+
+    background-color:#8B5E3C;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    align-items:flex-end;
+
+    padding-bottom:40px;
+
+    text-align:center;
+}
+
+.banner-texto{
+
+    width:100%;
+}
+
+.banner-texto p{
+
+    font-size:30px;
+
+    background-color:rgba(0,0,0,0.5);
+
+    padding:15px;
+
+    border-radius:10px;
+
+    display:inline-block;
+
+    color:white;
+}
+
+/* ======================= */
+/* ======= TITULOS ======= */
+/* ======================= */
+
+h2{
+
+    text-align:center;
+
+    color:#6EC6FF;
+
+    margin-top:60px;
+
+    font-size:45px;
+
+    text-shadow:2px 2px 5px black;
+}
+
+/* ======================= */
+/* ====== TARJETAS ======= */
+/* ======================= */
+
+.tarjeta{
+
+    width:80%;
+
+    margin:auto;
+
+    margin-top:40px;
+
+    background-color:#5C4033;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0px 0px 15px black;
+
+    transition:0.3s;
+}
+
+.tarjeta:hover{
+
+    transform:scale(1.02);
+}
+
+.tarjeta img{
+
+    width:100%;
+
+    height:350px;
+
+    object-fit:cover;
+}
+
+.info{
+
+    padding:25px;
+}
+
+.info h3{
+
+    color:#6EC6FF;
+
+    font-size:35px;
+}
+
+.info p{
+
+    font-size:21px;
+
+    line-height:1.6;
+}
+
+/* ======================= */
+/* ===== HIPERVINCULOS === */
+/* ======================= */
+
+.links{
+
+    text-align:center;
+
+    margin-top:50px;
+}
+
+.links a{
+
+    background-color:#6EC6FF;
+
+    color:#1B1B1B;
+
+    text-decoration:none;
+
+    padding:15px;
+
+    margin:10px;
+
+    display:inline-block;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.links a:hover{
+
+    background-color:white;
+
+    transform:scale(1.05);
+}
+
+/* ======================= */
+/* ========= VIDEO ======= */
+/* ======================= */
+
+.video{
+
+    text-align:center;
+
+    margin-top:50px;
+}
+
+.video iframe{
+
+    width:80%;
+
+    height:500px;
+
+    border-radius:20px;
+
+    border:5px solid white;
+}
+
+/* ======================= */
+/* ====== FORMULARIO ===== */
+/* ======================= */
+
+.formulario{
+
+    width:70%;
+
+    margin:auto;
+
+    margin-top:50px;
+
+    background-color:#5C4033;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0px 0px 15px black;
+}
+
+.formulario label{
+
+    font-size:20px;
+
+    color:#6EC6FF;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:10px;
+    margin-bottom:20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:16px;
+}
+
+.formulario button{
+
+    background-color:#6EC6FF;
+
+    color:black;
+
+    border:none;
+
+    padding:15px;
+
+    font-size:18px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.formulario button:hover{
+
+    background-color:white;
+
+    transform:scale(1.03);
+}
+
+/* ======================= */
+/* ========= FOOTER ====== */
+/* ======================= */
+
+footer{
+
+    background-color:#3E2723;
+
+    text-align:center;
+
+    padding:25px;
+
+    margin-top:50px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ====================================== -->
+<!-- ============== BANNER =============== -->
+<!-- ====================================== -->
+
+<div class="banner">
+
+    <div class="banner-texto">
+
+        <p>
+            El alma musical de Guatemala
+        </p>
+
+    </div>
+
+</div>
+
+<!-- ====================================== -->
+<!-- ============ IMAGENES =============== -->
+<!-- ====================================== -->
+
+<h2>SONIDOS QUE REPRESENTAN A GUATEMALA</h2>
+
+<!-- ===== IMAGEN 1 ===== -->
+
+<div class="tarjeta">
+
+<img src="https://images.squarespace-cdn.com/content/v1/5c464d62da02bcc680937c18/1614630197368-KOT8M8EV5KK33Q8GPFP5/pasted+image+0.png">
+
+<div class="info">
+
+<h3>Marimba Tradicional</h3>
+
+<p>
+La marimba es uno de los instrumentos más importantes
+de Guatemala. Su sonido transmite alegría, cultura y
+tradición en cada presentación.
+</p>
+
+</div>
+
+</div>
+
+<!-- ===== IMAGEN 2 ===== -->
+
+<div class="tarjeta">
+
+<img src="https://www.guatemala.com/fotos/2021/04/Familia-guatemalteca-fue-la-primera-en-poseer-una-marimba-en-Mataquescuintla-885x500.jpg">
+
+<div class="info">
+
+<h3>Música que Une Familias</h3>
+
+<p>
+La marimba ha acompañado celebraciones, eventos y
+tradiciones guatemaltecas durante muchos años,
+convirtiéndose en parte de nuestra identidad.
+</p>
+
+</div>
+
+</div>
+
+<!-- ===== IMAGEN 3 ===== -->
+
+<div class="tarjeta">
+
+<img src="https://www.prensalibre.com/wp-content/uploads/2019/04/bella1.jpg?quality=52">
+
+<div class="info">
+
+<h3>Arte y Talento</h3>
+
+<p>
+Cada melodía demuestra el talento y dedicación
+de los músicos chapines, manteniendo viva esta
+hermosa tradición cultural.
+</p>
+
+</div>
+
+</div>
+
+<!-- ===== IMAGEN 4 ===== -->
+
+<div class="tarjeta">
+
+<img src="https://thumbs.dreamstime.com/b/m%C3%BAsico-guatemalteco-tocando-marimba-con-atuendo-tradicional-f-un-ropa-guatemalteca-toca-una-el-instrumento-presenta-la-bandera-389516188.jpg">
+
+<div class="info">
+
+<h3>Orgullo Nacional</h3>
+
+<p>
+La marimba fue declarada símbolo patrio de Guatemala,
+representando el orgullo y la riqueza cultural del país.
+</p>
+
+</div>
+
+</div>
+
+<!-- ====================================== -->
+<!-- =========== HIPERVINCULOS ============ -->
+<!-- ====================================== -->
+
+<h2>CONOCE MÁS SOBRE NUESTRA CULTURA</h2>
+
+<div class="links">
+
+<a href="https://www.prensalibre.com/vida/escenario/la-marimba-es-instrumento-nacional-y-simbolo-patrio-de-guatemala/">
+Historia de la Marimba
+</a>
+
+<a href="https://musac.usac.edu.gt/wp-content/uploads/2025/06/Folleto-Marimba.pdf">
+Cultura de Guatemala
+</a>
+
+</div>
+
+<!-- ====================================== -->
+<!-- =============== VIDEO =============== -->
+<!-- ====================================== -->
+
+<h2>VIDEO MUSICAL DE MARIMBA</h2>
+
+<div class="video">
+
+<!-- ============================================ -->
+<!-- ===== PEGA SOLO EL ID DEL VIDEO ============ -->
+<!-- ============================================ -->
+
+<iframe
+src="https://youtu.be/hXvPj5hNth8?si=aOdiQxYeOCOgi_xc"
+allowfullscreen>
+</iframe>
+
+</div>
+
+<!-- ====================================== -->
+<!-- ============= FORMULARIO ============ -->
+<!-- ====================================== -->
+
+<h2>REGISTRO DE FUTUROS CLIENTES</h2>
+
+<div class="formulario">
+
+<form>
+
+<label>Nombre Completo:</label>
+<input type="text" placeholder="Ingrese su nombre">
+
+<label>País:</label>
+<input type="text" placeholder="Ingrese su país">
+
+<label>Edad:</label>
+<input type="number" placeholder="Ingrese su edad">
+
+<label>Correo Electrónico:</label>
+<input type="email" placeholder="Ingrese su correo">
+
+<label>Pasatiempos:</label>
+
+<select>
+
+<option>Escuchar música</option>
+<option>Tocar instrumentos</option>
+<option>Bailar</option>
+<option>Viajar</option>
+<option>Otro</option>
+
+</select>
+
+<label>Comentario:</label>
+
+<textarea rows="5" placeholder="Escriba un comentario"></textarea>
+
+<button type="submit">
+Enviar Información
+</button>
+
+</form>
+
+</div>
+
+<!-- ====================================== -->
+<!-- ============== FOOTER =============== -->
+<!-- ====================================== -->
+
+<footer>
+
+<h3>Marimba Chapina © 2026</h3>
+
+<p>
+Celebrando la música y cultura de Guatemala
+</p>
+
+<p>
+URL DEL SITIO: www.marimbachapina.com
+</p>
+
+</footer>
+
+</body>
+
+</html>
